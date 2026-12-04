@@ -2647,7 +2647,10 @@
 "pick_prob": 53.8,
 "margin": 0.9,
 "conf": 2,
-"created": "2026-11-24T07:47+00:00"
+"created": "2026-11-24T07:47+00:00",
+"score": "72-84",
+"result": "2",
+"win": true
 },
 {
 "key": "EL|2026-12-04|Zalgiris Kaunas|Dubai Basketball",
@@ -2666,7 +2669,10 @@
 "pick_prob": 63.0,
 "margin": 3.3,
 "conf": 4,
-"created": "2026-11-24T07:47+00:00"
+"created": "2026-11-24T07:47+00:00",
+"score": "90-109",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-04|Olympiacos Piraeus|LDLC ASVEL Villeurbanne",
@@ -2685,7 +2691,10 @@
 "pick_prob": 90.9,
 "margin": 14.3,
 "conf": 10,
-"created": "2026-11-24T07:47+00:00"
+"created": "2026-11-24T07:47+00:00",
+"score": "97-81",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-05|iLERNA Lleida|La Laguna Tenerife",
@@ -2986,9 +2995,9 @@
 "hid": "ZAL",
 "aid": "BAS",
 "pick": "1",
-"pick_prob": 78.9,
-"margin": 8.2,
-"conf": 8,
+"pick_prob": 76.8,
+"margin": 7.4,
+"conf": 7,
 "created": "2026-11-30T19:31+00:00"
 },
 {
@@ -3005,8 +3014,8 @@
 "hid": "HTA",
 "aid": "ASV",
 "pick": "1",
-"pick_prob": 79.3,
-"margin": 8.3,
+"pick_prob": 79.5,
+"margin": 8.4,
 "conf": 8,
 "created": "2026-11-30T19:31+00:00"
 },
@@ -3119,9 +3128,9 @@
 "hid": "DUB",
 "aid": "BES",
 "pick": "1",
-"pick_prob": 69.3,
-"margin": 5.1,
-"conf": 5,
+"pick_prob": 73.1,
+"margin": 6.2,
+"conf": 6,
 "created": "2026-12-01T05:50+00:00"
 },
 {
@@ -3156,9 +3165,9 @@
 "away": "Olympiacos Piraeus",
 "hid": "PAN",
 "aid": "OLY",
-"pick": "2",
-"pick_prob": 51.2,
-"margin": 0.3,
+"pick": "1",
+"pick_prob": 50.0,
+"margin": 0.0,
 "conf": 1,
 "created": "2026-12-01T05:50+00:00"
 },
