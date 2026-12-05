@@ -2713,7 +2713,10 @@
 "pick_prob": 69.5,
 "margin": 5.1,
 "conf": 5,
-"created": "2026-11-25T07:50+00:00"
+"created": "2026-11-25T07:50+00:00",
+"score": "78-92",
+"result": "2",
+"win": true
 },
 {
 "key": "ACB|2026-12-05|Monbus Obradoiro|Surne Bilbao",
@@ -2732,7 +2735,10 @@
 "pick_prob": 56.9,
 "margin": 1.7,
 "conf": 3,
-"created": "2026-11-25T07:50+00:00"
+"created": "2026-11-25T07:50+00:00",
+"score": "102-116",
+"result": "2",
+"win": false
 },
 {
 "key": "ACB|2026-12-05|Casademont Zaragoza|Río Breogán",
@@ -2751,7 +2757,10 @@
 "pick_prob": 56.2,
 "margin": 1.6,
 "conf": 2,
-"created": "2026-11-25T07:50+00:00"
+"created": "2026-11-25T07:50+00:00",
+"score": "94-100",
+"result": "2",
+"win": false
 },
 {
 "key": "ACB|2026-12-06|Kids&Us Manresa|Leyma Coruña",
@@ -2881,8 +2890,8 @@
 "hid": "barca",
 "aid": "lleida",
 "pick": "1",
-"pick_prob": 85.7,
-"margin": 11.1,
+"pick_prob": 86.2,
+"margin": 11.4,
 "conf": 9,
 "created": "2026-11-27T23:29+00:00"
 },
@@ -2900,9 +2909,9 @@
 "hid": "baskonia",
 "aid": "obradoiro",
 "pick": "1",
-"pick_prob": 73.7,
-"margin": 6.4,
-"conf": 6,
+"pick_prob": 75.4,
+"margin": 6.9,
+"conf": 7,
 "created": "2026-11-27T23:29+00:00"
 },
 {
@@ -2957,8 +2966,8 @@
 "hid": "andorra",
 "aid": "zaragoza",
 "pick": "1",
-"pick_prob": 50.2,
-"margin": 0.0,
+"pick_prob": 51.5,
+"margin": 0.4,
 "conf": 1,
 "created": "2026-11-29T15:42+00:00"
 },
@@ -3033,8 +3042,8 @@
 "hid": "breogan",
 "aid": "bilbao",
 "pick": "1",
-"pick_prob": 60.8,
-"margin": 2.7,
+"pick_prob": 60.0,
+"margin": 2.5,
 "conf": 3,
 "created": "2026-11-30T19:31+00:00"
 },
@@ -3223,8 +3232,8 @@
 "hid": "tenerife",
 "aid": "manresa",
 "pick": "1",
-"pick_prob": 77.8,
-"margin": 7.8,
+"pick_prob": 78.5,
+"margin": 8.0,
 "conf": 7,
 "created": "2026-12-01T05:50+00:00"
 },
@@ -3242,9 +3251,9 @@
 "hid": "breogan",
 "aid": "realmadrid",
 "pick": "2",
-"pick_prob": 65.6,
-"margin": 4.0,
-"conf": 5,
+"pick_prob": 64.4,
+"margin": 3.7,
+"conf": 4,
 "created": "2026-12-02T03:06+00:00"
 },
 {
@@ -3261,9 +3270,9 @@
 "hid": "joventut",
 "aid": "obradoiro",
 "pick": "1",
-"pick_prob": 68.9,
-"margin": 4.9,
-"conf": 5,
+"pick_prob": 70.8,
+"margin": 5.5,
+"conf": 6,
 "created": "2026-12-03T07:52+00:00"
 },
 {
@@ -3280,9 +3289,9 @@
 "hid": "bilbao",
 "aid": "zaragoza",
 "pick": "1",
-"pick_prob": 64.7,
-"margin": 3.8,
-"conf": 4,
+"pick_prob": 67.8,
+"margin": 4.6,
+"conf": 5,
 "created": "2026-12-03T07:52+00:00"
 },
 {
@@ -3318,8 +3327,8 @@
 "hid": "lleida",
 "aid": "unicaja",
 "pick": "2",
-"pick_prob": 64.5,
-"margin": 3.7,
+"pick_prob": 65.4,
+"margin": 4.0,
 "conf": 4,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3356,8 +3365,8 @@
 "hid": "tenerife",
 "aid": "girona",
 "pick": "1",
-"pick_prob": 77.3,
-"margin": 7.6,
+"pick_prob": 78.0,
+"margin": 7.8,
 "conf": 7,
 "created": "2026-12-03T07:52+00:00"
 },
