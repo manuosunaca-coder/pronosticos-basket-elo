@@ -2845,7 +2845,10 @@
 "pick_prob": 51.4,
 "margin": 0.3,
 "conf": 1,
-"created": "2026-11-25T23:40+00:00"
+"created": "2026-11-25T23:40+00:00",
+"score": "86-78",
+"result": "1",
+"win": false
 },
 {
 "key": "ACB|2026-12-06|Kosner Baskonia|UCAM Murcia",
@@ -2864,7 +2867,10 @@
 "pick_prob": 65.4,
 "margin": 3.9,
 "conf": 4,
-"created": "2026-11-25T23:40+00:00"
+"created": "2026-11-25T23:40+00:00",
+"score": "99-97",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-06|Unicaja|Valencia Basket",
@@ -2883,7 +2889,10 @@
 "pick_prob": 61.4,
 "margin": 2.9,
 "conf": 4,
-"created": "2026-11-25T23:40+00:00"
+"created": "2026-11-25T23:40+00:00",
+"score": "87-101",
+"result": "2",
+"win": true
 },
 {
 "key": "ACB|2026-12-08|Barça|iLERNA Lleida",
@@ -2918,8 +2927,8 @@
 "hid": "baskonia",
 "aid": "obradoiro",
 "pick": "1",
-"pick_prob": 75.4,
-"margin": 6.9,
+"pick_prob": 75.7,
+"margin": 7.0,
 "conf": 7,
 "created": "2026-11-27T23:29+00:00"
 },
@@ -2956,8 +2965,8 @@
 "hid": "joventut",
 "aid": "valencia",
 "pick": "2",
-"pick_prob": 61.9,
-"margin": 3.0,
+"pick_prob": 64.4,
+"margin": 3.7,
 "conf": 4,
 "created": "2026-11-27T23:29+00:00"
 },
@@ -3127,9 +3136,9 @@
 "hid": "murcia",
 "aid": "unicaja",
 "pick": "1",
-"pick_prob": 60.8,
-"margin": 2.7,
-"conf": 3,
+"pick_prob": 61.7,
+"margin": 3.0,
+"conf": 4,
 "created": "2026-11-30T19:31+00:00"
 },
 {
@@ -3165,8 +3174,8 @@
 "hid": "girona",
 "aid": "burgos",
 "pick": "1",
-"pick_prob": 60.8,
-"margin": 2.7,
+"pick_prob": 59.5,
+"margin": 2.4,
 "conf": 3,
 "created": "2026-12-01T05:50+00:00"
 },
@@ -3279,9 +3288,9 @@
 "hid": "joventut",
 "aid": "obradoiro",
 "pick": "1",
-"pick_prob": 70.8,
-"margin": 5.5,
-"conf": 6,
+"pick_prob": 69.6,
+"margin": 5.2,
+"conf": 5,
 "created": "2026-12-03T07:52+00:00"
 },
 {
@@ -3317,8 +3326,8 @@
 "hid": "coruna",
 "aid": "baskonia",
 "pick": "2",
-"pick_prob": 68.2,
-"margin": 4.7,
+"pick_prob": 68.5,
+"margin": 4.8,
 "conf": 5,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3336,8 +3345,8 @@
 "hid": "lleida",
 "aid": "unicaja",
 "pick": "2",
-"pick_prob": 65.4,
-"margin": 4.0,
+"pick_prob": 64.2,
+"margin": 3.6,
 "conf": 4,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3355,8 +3364,8 @@
 "hid": "andorra",
 "aid": "murcia",
 "pick": "2",
-"pick_prob": 60.7,
-"margin": 2.7,
+"pick_prob": 60.3,
+"margin": 2.6,
 "conf": 3,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3393,8 +3402,8 @@
 "hid": "manresa",
 "aid": "valencia",
 "pick": "2",
-"pick_prob": 73.2,
-"margin": 6.2,
+"pick_prob": 74.2,
+"margin": 6.6,
 "conf": 6,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3412,8 +3421,8 @@
 "hid": "burgos",
 "aid": "barca",
 "pick": "2",
-"pick_prob": 58.5,
-"margin": 2.1,
+"pick_prob": 57.2,
+"margin": 1.8,
 "conf": 3,
 "created": "2026-12-03T07:52+00:00"
 },
