@@ -2779,7 +2779,10 @@
 "pick_prob": 68.2,
 "margin": 4.7,
 "conf": 5,
-"created": "2026-11-25T23:40+00:00"
+"created": "2026-11-25T23:40+00:00",
+"score": "104-83",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-06|FIATC Girona|Barça",
@@ -2798,7 +2801,10 @@
 "pick_prob": 61.4,
 "margin": 2.9,
 "conf": 4,
-"created": "2026-11-25T23:40+00:00"
+"created": "2026-11-25T23:40+00:00",
+"score": "91-84",
+"result": "1",
+"win": false
 },
 {
 "key": "ACB|2026-12-06|Real Madrid|MoraBanc Andorra",
@@ -2817,7 +2823,10 @@
 "pick_prob": 89.2,
 "margin": 13.1,
 "conf": 10,
-"created": "2026-11-25T23:40+00:00"
+"created": "2026-11-25T23:40+00:00",
+"score": "116-78",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-06|Recoletas Salud San Pablo Burgos|Asisa Joventut",
@@ -2890,8 +2899,8 @@
 "hid": "barca",
 "aid": "lleida",
 "pick": "1",
-"pick_prob": 86.2,
-"margin": 11.4,
+"pick_prob": 85.4,
+"margin": 11.0,
 "conf": 9,
 "created": "2026-11-27T23:29+00:00"
 },
@@ -2928,8 +2937,8 @@
 "hid": "coruna",
 "aid": "realmadrid",
 "pick": "2",
-"pick_prob": 79.3,
-"margin": 8.3,
+"pick_prob": 80.6,
+"margin": 8.8,
 "conf": 8,
 "created": "2026-11-27T23:29+00:00"
 },
@@ -2966,8 +2975,8 @@
 "hid": "andorra",
 "aid": "zaragoza",
 "pick": "1",
-"pick_prob": 51.5,
-"margin": 0.4,
+"pick_prob": 50.8,
+"margin": 0.2,
 "conf": 1,
 "created": "2026-11-29T15:42+00:00"
 },
@@ -3156,8 +3165,8 @@
 "hid": "girona",
 "aid": "burgos",
 "pick": "1",
-"pick_prob": 59.3,
-"margin": 2.3,
+"pick_prob": 60.8,
+"margin": 2.7,
 "conf": 3,
 "created": "2026-12-01T05:50+00:00"
 },
@@ -3232,8 +3241,8 @@
 "hid": "tenerife",
 "aid": "manresa",
 "pick": "1",
-"pick_prob": 78.5,
-"margin": 8.0,
+"pick_prob": 77.5,
+"margin": 7.7,
 "conf": 7,
 "created": "2026-12-01T05:50+00:00"
 },
@@ -3251,8 +3260,8 @@
 "hid": "breogan",
 "aid": "realmadrid",
 "pick": "2",
-"pick_prob": 64.4,
-"margin": 3.7,
+"pick_prob": 65.0,
+"margin": 3.8,
 "conf": 4,
 "created": "2026-12-02T03:06+00:00"
 },
@@ -3308,8 +3317,8 @@
 "hid": "coruna",
 "aid": "baskonia",
 "pick": "2",
-"pick_prob": 66.9,
-"margin": 4.4,
+"pick_prob": 68.2,
+"margin": 4.7,
 "conf": 5,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3346,8 +3355,8 @@
 "hid": "andorra",
 "aid": "murcia",
 "pick": "2",
-"pick_prob": 60.1,
-"margin": 2.5,
+"pick_prob": 60.7,
+"margin": 2.7,
 "conf": 3,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3365,8 +3374,8 @@
 "hid": "tenerife",
 "aid": "girona",
 "pick": "1",
-"pick_prob": 78.0,
-"margin": 7.8,
+"pick_prob": 76.9,
+"margin": 7.5,
 "conf": 7,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3384,8 +3393,8 @@
 "hid": "manresa",
 "aid": "valencia",
 "pick": "2",
-"pick_prob": 74.3,
-"margin": 6.6,
+"pick_prob": 73.2,
+"margin": 6.2,
 "conf": 6,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3403,8 +3412,8 @@
 "hid": "burgos",
 "aid": "barca",
 "pick": "2",
-"pick_prob": 60.0,
-"margin": 2.5,
+"pick_prob": 58.5,
+"margin": 2.1,
 "conf": 3,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3540,5 +3549,62 @@
 "margin": 2.6,
 "conf": 3,
 "created": "2026-12-05T15:47+00:00"
+},
+{
+"key": "EL|2026-12-16|Besiktas Fuzul Istanbul|Armani Olimpia Milan",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-16",
+"time": "18:00",
+"round": "J17",
+"home": "Besiktas Fuzul Istanbul",
+"away": "Armani Olimpia Milan",
+"hid": "BES",
+"aid": "MIL",
+"pick": "1",
+"pick_prob": 62.7,
+"margin": 3.2,
+"conf": 4,
+"created": "2026-12-06T15:49+00:00"
+},
+{
+"key": "EL|2026-12-16|Panathinaikos AKTOR Athens|Crvena Zvezda Meridianbet Belgrade",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-16",
+"time": "20:15",
+"round": "J17",
+"home": "Panathinaikos AKTOR Athens",
+"away": "Crvena Zvezda Meridianbet Belgrade",
+"hid": "PAN",
+"aid": "RED",
+"pick": "1",
+"pick_prob": 73.1,
+"margin": 6.2,
+"conf": 6,
+"created": "2026-12-06T15:49+00:00"
+},
+{
+"key": "EL|2026-12-16|Kosner Baskonia Vitoria-Gasteiz|FC Barcelona",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-16",
+"time": "20:30",
+"round": "J17",
+"home": "Kosner Baskonia Vitoria-Gasteiz",
+"away": "FC Barcelona",
+"hid": "BAS",
+"aid": "BAR",
+"pick": "2",
+"pick_prob": 56.6,
+"margin": 1.6,
+"conf": 2,
+"created": "2026-12-06T15:49+00:00"
 }
 ]
