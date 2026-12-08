@@ -2911,7 +2911,10 @@
 "pick_prob": 85.4,
 "margin": 11.0,
 "conf": 9,
-"created": "2026-11-27T23:29+00:00"
+"created": "2026-11-27T23:29+00:00",
+"score": "105-75",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-08|Kosner Baskonia|Monbus Obradoiro",
@@ -2930,7 +2933,10 @@
 "pick_prob": 75.7,
 "margin": 7.0,
 "conf": 7,
-"created": "2026-11-27T23:29+00:00"
+"created": "2026-11-27T23:29+00:00",
+"score": "86-77",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-08|Leyma Coruña|Real Madrid",
@@ -2949,7 +2955,10 @@
 "pick_prob": 80.6,
 "margin": 8.8,
 "conf": 8,
-"created": "2026-11-27T23:29+00:00"
+"created": "2026-11-27T23:29+00:00",
+"score": "83-104",
+"result": "2",
+"win": true
 },
 {
 "key": "ACB|2026-12-08|Asisa Joventut|Valencia Basket",
@@ -3269,9 +3278,9 @@
 "hid": "breogan",
 "aid": "realmadrid",
 "pick": "2",
-"pick_prob": 65.0,
-"margin": 3.8,
-"conf": 4,
+"pick_prob": 65.7,
+"margin": 4.0,
+"conf": 5,
 "created": "2026-12-02T03:06+00:00"
 },
 {
@@ -3288,9 +3297,9 @@
 "hid": "joventut",
 "aid": "obradoiro",
 "pick": "1",
-"pick_prob": 69.6,
-"margin": 5.2,
-"conf": 5,
+"pick_prob": 70.1,
+"margin": 5.3,
+"conf": 6,
 "created": "2026-12-03T07:52+00:00"
 },
 {
@@ -3326,8 +3335,8 @@
 "hid": "coruna",
 "aid": "baskonia",
 "pick": "2",
-"pick_prob": 68.5,
-"margin": 4.8,
+"pick_prob": 69.7,
+"margin": 5.2,
 "conf": 5,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3345,8 +3354,8 @@
 "hid": "lleida",
 "aid": "unicaja",
 "pick": "2",
-"pick_prob": 64.2,
-"margin": 3.6,
+"pick_prob": 64.9,
+"margin": 3.8,
 "conf": 4,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3421,8 +3430,8 @@
 "hid": "burgos",
 "aid": "barca",
 "pick": "2",
-"pick_prob": 57.2,
-"margin": 1.8,
+"pick_prob": 57.9,
+"margin": 2.0,
 "conf": 3,
 "created": "2026-12-03T07:52+00:00"
 },
