@@ -2999,7 +2999,10 @@
 "pick_prob": 50.8,
 "margin": 0.2,
 "conf": 1,
-"created": "2026-11-29T15:42+00:00"
+"created": "2026-11-29T15:42+00:00",
+"score": "106-114",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-10|Fenerbahce Tarfin Istanbul|Anadolu Efes Istanbul",
@@ -3319,8 +3322,8 @@
 "hid": "bilbao",
 "aid": "zaragoza",
 "pick": "1",
-"pick_prob": 67.8,
-"margin": 4.6,
+"pick_prob": 66.6,
+"margin": 4.3,
 "conf": 5,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3376,9 +3379,9 @@
 "hid": "andorra",
 "aid": "murcia",
 "pick": "2",
-"pick_prob": 60.3,
-"margin": 2.6,
-"conf": 3,
+"pick_prob": 61.6,
+"margin": 2.9,
+"conf": 4,
 "created": "2026-12-03T07:52+00:00"
 },
 {
