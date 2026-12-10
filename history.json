@@ -3021,7 +3021,10 @@
 "pick_prob": 74.6,
 "margin": 6.7,
 "conf": 7,
-"created": "2026-11-30T19:31+00:00"
+"created": "2026-11-30T19:31+00:00",
+"score": "86-79",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-10|Zalgiris Kaunas|Kosner Baskonia Vitoria-Gasteiz",
@@ -3040,7 +3043,10 @@
 "pick_prob": 76.8,
 "margin": 7.4,
 "conf": 7,
-"created": "2026-11-30T19:31+00:00"
+"created": "2026-11-30T19:31+00:00",
+"score": "93-107",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-10|Hapoel IBI Tel Aviv|LDLC ASVEL Villeurbanne",
@@ -3059,7 +3065,10 @@
 "pick_prob": 79.5,
 "margin": 8.4,
 "conf": 8,
-"created": "2026-11-30T19:31+00:00"
+"created": "2026-11-30T19:31+00:00",
+"score": "110-81",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-10|Río Breogán|Surne Bilbao",
@@ -3078,7 +3087,10 @@
 "pick_prob": 60.0,
 "margin": 2.5,
 "conf": 3,
-"created": "2026-11-30T19:31+00:00"
+"created": "2026-11-30T19:31+00:00",
+"score": "95-100",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-10|Valencia Basket|Crvena Zvezda Meridianbet Belgrade",
@@ -3097,7 +3109,10 @@
 "pick_prob": 74.3,
 "margin": 6.6,
 "conf": 6,
-"created": "2026-11-30T19:31+00:00"
+"created": "2026-11-30T19:31+00:00",
+"score": "104-117",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-10|Armani Olimpia Milan|FC Bayern Munich",
@@ -3116,7 +3131,10 @@
 "pick_prob": 66.2,
 "margin": 4.2,
 "conf": 5,
-"created": "2026-11-30T19:31+00:00"
+"created": "2026-11-30T19:31+00:00",
+"score": "81-66",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-10|Paris Basketball|Real Madrid",
@@ -3135,7 +3153,10 @@
 "pick_prob": 51.8,
 "margin": 0.4,
 "conf": 1,
-"created": "2026-11-30T19:31+00:00"
+"created": "2026-11-30T19:31+00:00",
+"score": "80-75",
+"result": "1",
+"win": false
 },
 {
 "key": "ACB|2026-12-10|UCAM Murcia|Unicaja",
@@ -3154,7 +3175,10 @@
 "pick_prob": 61.7,
 "margin": 3.0,
 "conf": 4,
-"created": "2026-11-30T19:31+00:00"
+"created": "2026-11-30T19:31+00:00",
+"score": "85-77",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-11|Dubai Basketball|Besiktas Fuzul Istanbul",
@@ -3284,8 +3308,8 @@
 "hid": "breogan",
 "aid": "realmadrid",
 "pick": "2",
-"pick_prob": 65.7,
-"margin": 4.0,
+"pick_prob": 66.8,
+"margin": 4.3,
 "conf": 5,
 "created": "2026-12-02T03:06+00:00"
 },
@@ -3322,8 +3346,8 @@
 "hid": "bilbao",
 "aid": "zaragoza",
 "pick": "1",
-"pick_prob": 66.6,
-"margin": 4.3,
+"pick_prob": 67.8,
+"margin": 4.6,
 "conf": 5,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3360,8 +3384,8 @@
 "hid": "lleida",
 "aid": "unicaja",
 "pick": "2",
-"pick_prob": 64.9,
-"margin": 3.8,
+"pick_prob": 64.0,
+"margin": 3.6,
 "conf": 4,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3379,8 +3403,8 @@
 "hid": "andorra",
 "aid": "murcia",
 "pick": "2",
-"pick_prob": 61.6,
-"margin": 2.9,
+"pick_prob": 62.4,
+"margin": 3.2,
 "conf": 4,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3454,9 +3478,9 @@
 "away": "Zalgiris Kaunas",
 "hid": "TEL",
 "aid": "ZAL",
-"pick": "2",
-"pick_prob": 52.1,
-"margin": 0.5,
+"pick": "1",
+"pick_prob": 51.3,
+"margin": 0.3,
 "conf": 1,
 "created": "2026-12-05T15:47+00:00"
 },
@@ -3474,8 +3498,8 @@
 "hid": "IST",
 "aid": "PAR",
 "pick": "1",
-"pick_prob": 57.5,
-"margin": 1.9,
+"pick_prob": 56.9,
+"margin": 1.7,
 "conf": 3,
 "created": "2026-12-05T15:47+00:00"
 },
@@ -3493,8 +3517,8 @@
 "hid": "ULK",
 "aid": "HTA",
 "pick": "1",
-"pick_prob": 70.9,
-"margin": 5.5,
+"pick_prob": 70.5,
+"margin": 5.4,
 "conf": 6,
 "created": "2026-12-05T15:47+00:00"
 },
@@ -3512,8 +3536,8 @@
 "hid": "VIR",
 "aid": "ASV",
 "pick": "1",
-"pick_prob": 71.5,
-"margin": 5.7,
+"pick_prob": 72.3,
+"margin": 6.0,
 "conf": 6,
 "created": "2026-12-05T15:47+00:00"
 },
@@ -3531,8 +3555,8 @@
 "hid": "PAM",
 "aid": "DUB",
 "pick": "1",
-"pick_prob": 69.1,
-"margin": 5.0,
+"pick_prob": 66.4,
+"margin": 4.2,
 "conf": 5,
 "created": "2026-12-05T15:47+00:00"
 },
@@ -3550,9 +3574,9 @@
 "hid": "MAD",
 "aid": "MUN",
 "pick": "1",
-"pick_prob": 83.3,
+"pick_prob": 83.4,
 "margin": 10.0,
-"conf": 8,
+"conf": 9,
 "created": "2026-12-05T15:47+00:00"
 },
 {
@@ -3569,8 +3593,8 @@
 "hid": "PRS",
 "aid": "OLY",
 "pick": "2",
-"pick_prob": 60.2,
-"margin": 2.6,
+"pick_prob": 59.2,
+"margin": 2.3,
 "conf": 3,
 "created": "2026-12-05T15:47+00:00"
 },
@@ -3588,8 +3612,8 @@
 "hid": "BES",
 "aid": "MIL",
 "pick": "1",
-"pick_prob": 62.7,
-"margin": 3.2,
+"pick_prob": 61.6,
+"margin": 2.9,
 "conf": 4,
 "created": "2026-12-06T15:49+00:00"
 },
@@ -3607,8 +3631,8 @@
 "hid": "PAN",
 "aid": "RED",
 "pick": "1",
-"pick_prob": 73.1,
-"margin": 6.2,
+"pick_prob": 70.6,
+"margin": 5.4,
 "conf": 6,
 "created": "2026-12-06T15:49+00:00"
 },
@@ -3626,8 +3650,8 @@
 "hid": "BAS",
 "aid": "BAR",
 "pick": "2",
-"pick_prob": 56.6,
-"margin": 1.6,
+"pick_prob": 53.2,
+"margin": 0.8,
 "conf": 2,
 "created": "2026-12-06T15:49+00:00"
 },
@@ -3645,9 +3669,9 @@
 "hid": "HTA",
 "aid": "ZAL",
 "pick": "1",
-"pick_prob": 61.5,
-"margin": 2.9,
-"conf": 4,
+"pick_prob": 65.6,
+"margin": 4.0,
+"conf": 5,
 "created": "2026-12-07T19:56+00:00"
 },
 {
@@ -3664,8 +3688,8 @@
 "hid": "ULK",
 "aid": "TEL",
 "pick": "1",
-"pick_prob": 80.9,
-"margin": 8.9,
+"pick_prob": 81.2,
+"margin": 9.1,
 "conf": 8,
 "created": "2026-12-07T19:56+00:00"
 },
@@ -3683,9 +3707,9 @@
 "hid": "ASV",
 "aid": "DUB",
 "pick": "2",
-"pick_prob": 64.6,
-"margin": 3.7,
-"conf": 4,
+"pick_prob": 65.6,
+"margin": 4.0,
+"conf": 5,
 "created": "2026-12-07T19:56+00:00"
 },
 {
@@ -3702,9 +3726,9 @@
 "hid": "MAD",
 "aid": "PAM",
 "pick": "1",
-"pick_prob": 63.9,
-"margin": 3.6,
-"conf": 4,
+"pick_prob": 65.8,
+"margin": 4.1,
+"conf": 5,
 "created": "2026-12-07T19:56+00:00"
 },
 {
@@ -3721,8 +3745,8 @@
 "hid": "IST",
 "aid": "MIL",
 "pick": "1",
-"pick_prob": 64.9,
-"margin": 3.8,
+"pick_prob": 63.3,
+"margin": 3.4,
 "conf": 4,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3759,8 +3783,8 @@
 "hid": "MUN",
 "aid": "PAN",
 "pick": "2",
-"pick_prob": 61.9,
-"margin": 3.0,
+"pick_prob": 63.0,
+"margin": 3.3,
 "conf": 4,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3778,9 +3802,9 @@
 "hid": "RED",
 "aid": "BES",
 "pick": "1",
-"pick_prob": 67.8,
-"margin": 4.6,
-"conf": 5,
+"pick_prob": 70.4,
+"margin": 5.4,
+"conf": 6,
 "created": "2026-12-08T04:27+00:00"
 },
 {
@@ -3797,8 +3821,8 @@
 "hid": "BAS",
 "aid": "PRS",
 "pick": "2",
-"pick_prob": 56.5,
-"margin": 1.6,
+"pick_prob": 54.1,
+"margin": 1.0,
 "conf": 2,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3835,8 +3859,8 @@
 "hid": "murcia",
 "aid": "burgos",
 "pick": "1",
-"pick_prob": 70.6,
-"margin": 5.4,
+"pick_prob": 71.4,
+"margin": 5.7,
 "conf": 6,
 "created": "2026-12-09T01:20+00:00"
 },
@@ -3854,8 +3878,8 @@
 "hid": "unicaja",
 "aid": "joventut",
 "pick": "1",
-"pick_prob": 59.4,
-"margin": 2.4,
+"pick_prob": 58.5,
+"margin": 2.1,
 "conf": 3,
 "created": "2026-12-09T01:20+00:00"
 },
@@ -3873,9 +3897,9 @@
 "hid": "lleida",
 "aid": "breogan",
 "pick": "2",
-"pick_prob": 62.1,
-"margin": 3.1,
-"conf": 4,
+"pick_prob": 60.9,
+"margin": 2.7,
+"conf": 3,
 "created": "2026-12-09T01:20+00:00"
 },
 {
@@ -3936,6 +3960,25 @@
 "created": "2026-12-10T05:44+00:00"
 },
 {
+"key": "ACB|2026-12-20|Kosner Baskonia|MoraBanc Andorra",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2026-12-20",
+"time": "12:30",
+"round": "J13",
+"home": "Kosner Baskonia",
+"away": "MoraBanc Andorra",
+"hid": "baskonia",
+"aid": "andorra",
+"pick": "1",
+"pick_prob": 83.1,
+"margin": 9.9,
+"conf": 8,
+"created": "2026-12-10T05:44+00:00"
+},
+{
 "key": "ACB|2026-12-20|Surne Bilbao|Barça",
 "lg": "ACB",
 "league": "Liga Endesa",
@@ -3948,29 +3991,10 @@
 "away": "Barça",
 "hid": "bilbao",
 "aid": "barca",
-"pick": "2",
-"pick_prob": 50.2,
-"margin": 0.1,
-"conf": 1,
-"created": "2026-12-10T05:44+00:00"
-},
-{
-"key": "ACB|2026-12-20|Kosner Baskonia|MoraBanc Andorra",
-"lg": "ACB",
-"league": "Liga Endesa",
-"flag": "es",
-"season": 2026,
-"date": "2026-12-20",
-"time": "18:00",
-"round": "J13",
-"home": "Kosner Baskonia",
-"away": "MoraBanc Andorra",
-"hid": "baskonia",
-"aid": "andorra",
 "pick": "1",
-"pick_prob": 83.1,
-"margin": 9.9,
-"conf": 8,
+"pick_prob": 51.0,
+"margin": 0.3,
+"conf": 1,
 "created": "2026-12-10T05:44+00:00"
 },
 {
