@@ -3197,7 +3197,10 @@
 "pick_prob": 73.1,
 "margin": 6.2,
 "conf": 6,
-"created": "2026-12-01T05:50+00:00"
+"created": "2026-12-01T05:50+00:00",
+"score": "103-82",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-11|FIATC Girona|Recoletas Salud San Pablo Burgos",
@@ -3216,7 +3219,10 @@
 "pick_prob": 59.5,
 "margin": 2.4,
 "conf": 3,
-"created": "2026-12-01T05:50+00:00"
+"created": "2026-12-01T05:50+00:00",
+"score": "101-99",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-11|Panathinaikos AKTOR Athens|Olympiacos Piraeus",
@@ -3235,7 +3241,10 @@
 "pick_prob": 50.0,
 "margin": 0.0,
 "conf": 1,
-"created": "2026-12-01T05:50+00:00"
+"created": "2026-12-01T05:50+00:00",
+"score": "83-76",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-11|Virtus Bologna|Maccabi Rapyd Tel Aviv",
@@ -3254,7 +3263,10 @@
 "pick_prob": 64.7,
 "margin": 3.8,
 "conf": 4,
-"created": "2026-12-01T05:50+00:00"
+"created": "2026-12-01T05:50+00:00",
+"score": "100-87",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-11|Partizan Mozzart Bet Belgrade|FC Barcelona",
@@ -3273,7 +3285,10 @@
 "pick_prob": 60.4,
 "margin": 2.6,
 "conf": 3,
-"created": "2026-12-01T05:50+00:00"
+"created": "2026-12-01T05:50+00:00",
+"score": "83-76",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-11|La Laguna Tenerife|Kids&Us Manresa",
@@ -3292,7 +3307,10 @@
 "pick_prob": 77.5,
 "margin": 7.7,
 "conf": 7,
-"created": "2026-12-01T05:50+00:00"
+"created": "2026-12-01T05:50+00:00",
+"score": "91-97",
+"result": "2",
+"win": false
 },
 {
 "key": "ACB|2026-12-12|Río Breogán|Real Madrid",
@@ -3422,8 +3440,8 @@
 "hid": "tenerife",
 "aid": "girona",
 "pick": "1",
-"pick_prob": 76.9,
-"margin": 7.5,
+"pick_prob": 75.0,
+"margin": 6.8,
 "conf": 7,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3441,8 +3459,8 @@
 "hid": "manresa",
 "aid": "valencia",
 "pick": "2",
-"pick_prob": 72.8,
-"margin": 6.1,
+"pick_prob": 71.1,
+"margin": 5.6,
 "conf": 6,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3460,8 +3478,8 @@
 "hid": "burgos",
 "aid": "barca",
 "pick": "2",
-"pick_prob": 57.9,
-"margin": 2.0,
+"pick_prob": 58.4,
+"margin": 2.1,
 "conf": 3,
 "created": "2026-12-03T07:52+00:00"
 },
@@ -3479,8 +3497,8 @@
 "hid": "TEL",
 "aid": "ZAL",
 "pick": "1",
-"pick_prob": 51.3,
-"margin": 0.3,
+"pick_prob": 50.2,
+"margin": 0.0,
 "conf": 1,
 "created": "2026-12-05T15:47+00:00"
 },
@@ -3498,9 +3516,9 @@
 "hid": "IST",
 "aid": "PAR",
 "pick": "1",
-"pick_prob": 56.9,
-"margin": 1.7,
-"conf": 3,
+"pick_prob": 56.0,
+"margin": 1.5,
+"conf": 2,
 "created": "2026-12-05T15:47+00:00"
 },
 {
@@ -3536,8 +3554,8 @@
 "hid": "VIR",
 "aid": "ASV",
 "pick": "1",
-"pick_prob": 72.3,
-"margin": 6.0,
+"pick_prob": 73.3,
+"margin": 6.3,
 "conf": 6,
 "created": "2026-12-05T15:47+00:00"
 },
@@ -3555,9 +3573,9 @@
 "hid": "PAM",
 "aid": "DUB",
 "pick": "1",
-"pick_prob": 66.4,
-"margin": 4.2,
-"conf": 5,
+"pick_prob": 65.4,
+"margin": 3.9,
+"conf": 4,
 "created": "2026-12-05T15:47+00:00"
 },
 {
@@ -3593,8 +3611,8 @@
 "hid": "PRS",
 "aid": "OLY",
 "pick": "2",
-"pick_prob": 59.2,
-"margin": 2.3,
+"pick_prob": 58.0,
+"margin": 2.0,
 "conf": 3,
 "created": "2026-12-05T15:47+00:00"
 },
@@ -3612,9 +3630,9 @@
 "hid": "BES",
 "aid": "MIL",
 "pick": "1",
-"pick_prob": 61.6,
-"margin": 2.9,
-"conf": 4,
+"pick_prob": 60.5,
+"margin": 2.6,
+"conf": 3,
 "created": "2026-12-06T15:49+00:00"
 },
 {
@@ -3631,8 +3649,8 @@
 "hid": "PAN",
 "aid": "RED",
 "pick": "1",
-"pick_prob": 70.6,
-"margin": 5.4,
+"pick_prob": 71.6,
+"margin": 5.7,
 "conf": 6,
 "created": "2026-12-06T15:49+00:00"
 },
@@ -3650,8 +3668,8 @@
 "hid": "BAS",
 "aid": "BAR",
 "pick": "2",
-"pick_prob": 53.2,
-"margin": 0.8,
+"pick_prob": 52.3,
+"margin": 0.6,
 "conf": 2,
 "created": "2026-12-06T15:49+00:00"
 },
@@ -3688,8 +3706,8 @@
 "hid": "ULK",
 "aid": "TEL",
 "pick": "1",
-"pick_prob": 81.2,
-"margin": 9.1,
+"pick_prob": 81.9,
+"margin": 9.4,
 "conf": 8,
 "created": "2026-12-07T19:56+00:00"
 },
@@ -3707,8 +3725,8 @@
 "hid": "ASV",
 "aid": "DUB",
 "pick": "2",
-"pick_prob": 65.6,
-"margin": 4.0,
+"pick_prob": 66.6,
+"margin": 4.3,
 "conf": 5,
 "created": "2026-12-07T19:56+00:00"
 },
@@ -3764,8 +3782,8 @@
 "hid": "OLY",
 "aid": "PAR",
 "pick": "1",
-"pick_prob": 81.1,
-"margin": 9.0,
+"pick_prob": 79.7,
+"margin": 8.5,
 "conf": 8,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3783,8 +3801,8 @@
 "hid": "MUN",
 "aid": "PAN",
 "pick": "2",
-"pick_prob": 63.0,
-"margin": 3.3,
+"pick_prob": 64.1,
+"margin": 3.6,
 "conf": 4,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3802,8 +3820,8 @@
 "hid": "RED",
 "aid": "BES",
 "pick": "1",
-"pick_prob": 70.4,
-"margin": 5.4,
+"pick_prob": 71.3,
+"margin": 5.7,
 "conf": 6,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3840,8 +3858,8 @@
 "hid": "BAR",
 "aid": "VIR",
 "pick": "1",
-"pick_prob": 73.0,
-"margin": 6.2,
+"pick_prob": 71.3,
+"margin": 5.7,
 "conf": 6,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3859,8 +3877,8 @@
 "hid": "murcia",
 "aid": "burgos",
 "pick": "1",
-"pick_prob": 71.4,
-"margin": 5.7,
+"pick_prob": 71.8,
+"margin": 5.8,
 "conf": 6,
 "created": "2026-12-09T01:20+00:00"
 },
@@ -3935,9 +3953,9 @@
 "hid": "manresa",
 "aid": "girona",
 "pick": "1",
-"pick_prob": 59.7,
-"margin": 2.5,
-"conf": 3,
+"pick_prob": 61.2,
+"margin": 2.8,
+"conf": 4,
 "created": "2026-12-10T05:44+00:00"
 },
 {
@@ -3954,9 +3972,9 @@
 "hid": "valencia",
 "aid": "tenerife",
 "pick": "1",
-"pick_prob": 73.9,
-"margin": 6.5,
-"conf": 6,
+"pick_prob": 75.5,
+"margin": 7.0,
+"conf": 7,
 "created": "2026-12-10T05:44+00:00"
 },
 {
@@ -4015,5 +4033,100 @@
 "margin": 5.5,
 "conf": 6,
 "created": "2026-12-10T05:44+00:00"
+},
+{
+"key": "EL|2026-12-22|Besiktas Fuzul Istanbul|Fenerbahce Tarfin Istanbul",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-22",
+"time": "18:00",
+"round": "J19",
+"home": "Besiktas Fuzul Istanbul",
+"away": "Fenerbahce Tarfin Istanbul",
+"hid": "BES",
+"aid": "ULK",
+"pick": "2",
+"pick_prob": 56.5,
+"margin": 1.6,
+"conf": 2,
+"created": "2026-12-11T23:45+00:00"
+},
+{
+"key": "EL|2026-12-22|Hapoel IBI Tel Aviv|Partizan Mozzart Bet Belgrade",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-22",
+"time": "19:45",
+"round": "J19",
+"home": "Hapoel IBI Tel Aviv",
+"away": "Partizan Mozzart Bet Belgrade",
+"hid": "HTA",
+"aid": "PAR",
+"pick": "1",
+"pick_prob": 62.0,
+"margin": 3.0,
+"conf": 4,
+"created": "2026-12-11T23:45+00:00"
+},
+{
+"key": "EL|2026-12-22|FC Bayern Munich|Olympiacos Piraeus",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-22",
+"time": "20:00",
+"round": "J19",
+"home": "FC Bayern Munich",
+"away": "Olympiacos Piraeus",
+"hid": "MUN",
+"aid": "OLY",
+"pick": "2",
+"pick_prob": 72.6,
+"margin": 6.0,
+"conf": 6,
+"created": "2026-12-11T23:45+00:00"
+},
+{
+"key": "EL|2026-12-22|LDLC ASVEL Villeurbanne|FC Barcelona",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-22",
+"time": "20:00",
+"round": "J19",
+"home": "LDLC ASVEL Villeurbanne",
+"away": "FC Barcelona",
+"hid": "ASV",
+"aid": "BAR",
+"pick": "2",
+"pick_prob": 61.1,
+"margin": 2.8,
+"conf": 3,
+"created": "2026-12-11T23:45+00:00"
+},
+{
+"key": "EL|2026-12-22|Virtus Bologna|Real Madrid",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-22",
+"time": "20:30",
+"round": "J19",
+"home": "Virtus Bologna",
+"away": "Real Madrid",
+"hid": "VIR",
+"aid": "MAD",
+"pick": "2",
+"pick_prob": 61.8,
+"margin": 3.0,
+"conf": 4,
+"created": "2026-12-11T23:45+00:00"
 }
 ]
