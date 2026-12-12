@@ -3329,7 +3329,10 @@
 "pick_prob": 66.8,
 "margin": 4.3,
 "conf": 5,
-"created": "2026-12-02T03:06+00:00"
+"created": "2026-12-02T03:06+00:00",
+"score": "104-126",
+"result": "2",
+"win": true
 },
 {
 "key": "ACB|2026-12-13|Asisa Joventut|Monbus Obradoiro",
@@ -3915,8 +3918,8 @@
 "hid": "lleida",
 "aid": "breogan",
 "pick": "2",
-"pick_prob": 60.9,
-"margin": 2.7,
+"pick_prob": 59.4,
+"margin": 2.4,
 "conf": 3,
 "created": "2026-12-09T01:20+00:00"
 },
@@ -4029,8 +4032,8 @@
 "hid": "zaragoza",
 "aid": "realmadrid",
 "pick": "2",
-"pick_prob": 70.7,
-"margin": 5.5,
+"pick_prob": 71.9,
+"margin": 5.8,
 "conf": 6,
 "created": "2026-12-10T05:44+00:00"
 },
