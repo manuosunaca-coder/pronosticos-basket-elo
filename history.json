@@ -3527,7 +3527,10 @@
 "pick_prob": 50.2,
 "margin": 0.0,
 "conf": 1,
-"created": "2026-12-05T15:47+00:00"
+"created": "2026-12-05T15:47+00:00",
+"score": "77-93",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-15|Anadolu Efes Istanbul|Partizan Mozzart Bet Belgrade",
@@ -3546,7 +3549,10 @@
 "pick_prob": 56.0,
 "margin": 1.5,
 "conf": 2,
-"created": "2026-12-05T15:47+00:00"
+"created": "2026-12-05T15:47+00:00",
+"score": "89-76",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-15|Fenerbahce Tarfin Istanbul|Hapoel IBI Tel Aviv",
@@ -3565,7 +3571,10 @@
 "pick_prob": 70.5,
 "margin": 5.4,
 "conf": 6,
-"created": "2026-12-05T15:47+00:00"
+"created": "2026-12-05T15:47+00:00",
+"score": "75-65",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-15|Virtus Bologna|LDLC ASVEL Villeurbanne",
@@ -3584,7 +3593,10 @@
 "pick_prob": 73.3,
 "margin": 6.3,
 "conf": 6,
-"created": "2026-12-05T15:47+00:00"
+"created": "2026-12-05T15:47+00:00",
+"score": "96-83",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-15|Valencia Basket|Dubai Basketball",
@@ -3603,7 +3615,10 @@
 "pick_prob": 65.4,
 "margin": 3.9,
 "conf": 4,
-"created": "2026-12-05T15:47+00:00"
+"created": "2026-12-05T15:47+00:00",
+"score": "94-77",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-15|Real Madrid|FC Bayern Munich",
@@ -3622,7 +3637,10 @@
 "pick_prob": 83.4,
 "margin": 10.0,
 "conf": 9,
-"created": "2026-12-05T15:47+00:00"
+"created": "2026-12-05T15:47+00:00",
+"score": "99-100",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-15|Paris Basketball|Olympiacos Piraeus",
@@ -3641,7 +3659,10 @@
 "pick_prob": 58.0,
 "margin": 2.0,
 "conf": 3,
-"created": "2026-12-05T15:47+00:00"
+"created": "2026-12-05T15:47+00:00",
+"score": "64-71",
+"result": "2",
+"win": true
 },
 {
 "key": "EL|2026-12-16|Besiktas Fuzul Istanbul|Armani Olimpia Milan",
@@ -3714,9 +3735,9 @@
 "hid": "HTA",
 "aid": "ZAL",
 "pick": "1",
-"pick_prob": 65.6,
-"margin": 4.0,
-"conf": 5,
+"pick_prob": 63.0,
+"margin": 3.3,
+"conf": 4,
 "created": "2026-12-07T19:56+00:00"
 },
 {
@@ -3733,9 +3754,9 @@
 "hid": "ULK",
 "aid": "TEL",
 "pick": "1",
-"pick_prob": 81.9,
-"margin": 9.4,
-"conf": 8,
+"pick_prob": 83.5,
+"margin": 10.1,
+"conf": 9,
 "created": "2026-12-07T19:56+00:00"
 },
 {
@@ -3752,8 +3773,8 @@
 "hid": "ASV",
 "aid": "DUB",
 "pick": "2",
-"pick_prob": 66.6,
-"margin": 4.3,
+"pick_prob": 66.2,
+"margin": 4.2,
 "conf": 5,
 "created": "2026-12-07T19:56+00:00"
 },
@@ -3771,9 +3792,9 @@
 "hid": "MAD",
 "aid": "PAM",
 "pick": "1",
-"pick_prob": 65.8,
-"margin": 4.1,
-"conf": 5,
+"pick_prob": 63.4,
+"margin": 3.4,
+"conf": 4,
 "created": "2026-12-07T19:56+00:00"
 },
 {
@@ -3790,8 +3811,8 @@
 "hid": "IST",
 "aid": "MIL",
 "pick": "1",
-"pick_prob": 63.3,
-"margin": 3.4,
+"pick_prob": 64.7,
+"margin": 3.8,
 "conf": 4,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3809,8 +3830,8 @@
 "hid": "OLY",
 "aid": "PAR",
 "pick": "1",
-"pick_prob": 79.7,
-"margin": 8.5,
+"pick_prob": 81.3,
+"margin": 9.1,
 "conf": 8,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3828,8 +3849,8 @@
 "hid": "MUN",
 "aid": "PAN",
 "pick": "2",
-"pick_prob": 64.1,
-"margin": 3.6,
+"pick_prob": 63.0,
+"margin": 3.3,
 "conf": 4,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3866,8 +3887,8 @@
 "hid": "BAS",
 "aid": "PRS",
 "pick": "2",
-"pick_prob": 54.1,
-"margin": 1.0,
+"pick_prob": 53.2,
+"margin": 0.8,
 "conf": 2,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -3885,8 +3906,8 @@
 "hid": "BAR",
 "aid": "VIR",
 "pick": "1",
-"pick_prob": 71.3,
-"margin": 5.7,
+"pick_prob": 70.7,
+"margin": 5.5,
 "conf": 6,
 "created": "2026-12-08T04:27+00:00"
 },
@@ -4075,9 +4096,9 @@
 "hid": "BES",
 "aid": "ULK",
 "pick": "2",
-"pick_prob": 56.5,
-"margin": 1.6,
-"conf": 2,
+"pick_prob": 57.3,
+"margin": 1.8,
+"conf": 3,
 "created": "2026-12-11T23:45+00:00"
 },
 {
@@ -4094,8 +4115,8 @@
 "hid": "HTA",
 "aid": "PAR",
 "pick": "1",
-"pick_prob": 62.0,
-"margin": 3.0,
+"pick_prob": 62.7,
+"margin": 3.2,
 "conf": 4,
 "created": "2026-12-11T23:45+00:00"
 },
@@ -4113,7 +4134,7 @@
 "hid": "MUN",
 "aid": "OLY",
 "pick": "2",
-"pick_prob": 72.6,
+"pick_prob": 72.4,
 "margin": 6.0,
 "conf": 6,
 "created": "2026-12-11T23:45+00:00"
@@ -4132,9 +4153,9 @@
 "hid": "ASV",
 "aid": "BAR",
 "pick": "2",
-"pick_prob": 61.1,
-"margin": 2.8,
-"conf": 3,
+"pick_prob": 61.9,
+"margin": 3.0,
+"conf": 4,
 "created": "2026-12-11T23:45+00:00"
 },
 {
@@ -4151,9 +4172,9 @@
 "hid": "VIR",
 "aid": "MAD",
 "pick": "2",
-"pick_prob": 61.8,
-"margin": 3.0,
-"conf": 4,
+"pick_prob": 59.9,
+"margin": 2.5,
+"conf": 3,
 "created": "2026-12-11T23:45+00:00"
 },
 {
@@ -4170,8 +4191,8 @@
 "hid": "DUB",
 "aid": "PAN",
 "pick": "1",
-"pick_prob": 55.8,
-"margin": 1.5,
+"pick_prob": 54.5,
+"margin": 1.1,
 "conf": 2,
 "created": "2026-12-13T05:59+00:00"
 },
@@ -4189,8 +4210,8 @@
 "hid": "ZAL",
 "aid": "PAM",
 "pick": "2",
-"pick_prob": 51.1,
-"margin": 0.3,
+"pick_prob": 50.4,
+"margin": 0.1,
 "conf": 1,
 "created": "2026-12-13T05:59+00:00"
 },
@@ -4226,10 +4247,10 @@
 "away": "Anadolu Efes Istanbul",
 "hid": "TEL",
 "aid": "IST",
-"pick": "1",
-"pick_prob": 52.5,
-"margin": 0.6,
-"conf": 2,
+"pick": "2",
+"pick_prob": 51.1,
+"margin": 0.3,
+"conf": 1,
 "created": "2026-12-13T05:59+00:00"
 },
 {
@@ -4246,8 +4267,8 @@
 "hid": "MIL",
 "aid": "PRS",
 "pick": "1",
-"pick_prob": 53.0,
-"margin": 0.7,
+"pick_prob": 53.9,
+"margin": 1.0,
 "conf": 2,
 "created": "2026-12-13T05:59+00:00"
 }
