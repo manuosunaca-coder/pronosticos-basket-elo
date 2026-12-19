@@ -3835,7 +3835,10 @@
 "pick_prob": 63.3,
 "margin": 3.4,
 "conf": 4,
-"created": "2026-12-08T04:27+00:00"
+"created": "2026-12-08T04:27+00:00",
+"score": "72-77",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-18|Olympiacos Piraeus|Partizan Mozzart Bet Belgrade",
@@ -3854,7 +3857,10 @@
 "pick_prob": 81.3,
 "margin": 9.1,
 "conf": 8,
-"created": "2026-12-08T04:27+00:00"
+"created": "2026-12-08T04:27+00:00",
+"score": "80-71",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-18|FC Bayern Munich|Panathinaikos AKTOR Athens",
@@ -3873,7 +3879,10 @@
 "pick_prob": 60.4,
 "margin": 2.6,
 "conf": 3,
-"created": "2026-12-08T04:27+00:00"
+"created": "2026-12-08T04:27+00:00",
+"score": "70-85",
+"result": "2",
+"win": true
 },
 {
 "key": "EL|2026-12-18|Crvena Zvezda Meridianbet Belgrade|Besiktas Fuzul Istanbul",
@@ -3892,7 +3901,10 @@
 "pick_prob": 74.7,
 "margin": 6.7,
 "conf": 7,
-"created": "2026-12-08T04:27+00:00"
+"created": "2026-12-08T04:27+00:00",
+"score": "113-73",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-18|Kosner Baskonia Vitoria-Gasteiz|Paris Basketball",
@@ -3911,7 +3923,10 @@
 "pick_prob": 52.0,
 "margin": 0.5,
 "conf": 1,
-"created": "2026-12-08T04:27+00:00"
+"created": "2026-12-08T04:27+00:00",
+"score": "100-83",
+"result": "1",
+"win": false
 },
 {
 "key": "EL|2026-12-18|FC Barcelona|Virtus Bologna",
@@ -3930,7 +3945,10 @@
 "pick_prob": 69.7,
 "margin": 5.2,
 "conf": 5,
-"created": "2026-12-08T04:27+00:00"
+"created": "2026-12-08T04:27+00:00",
+"score": "97-106",
+"result": "2",
+"win": false
 },
 {
 "key": "ACB|2026-12-19|UCAM Murcia|Recoletas Salud San Pablo Burgos",
@@ -4117,8 +4135,8 @@
 "hid": "BES",
 "aid": "ULK",
 "pick": "2",
-"pick_prob": 59.3,
-"margin": 2.3,
+"pick_prob": 60.9,
+"margin": 2.8,
 "conf": 3,
 "created": "2026-12-11T23:45+00:00"
 },
@@ -4136,8 +4154,8 @@
 "hid": "HTA",
 "aid": "PAR",
 "pick": "1",
-"pick_prob": 62.0,
-"margin": 3.0,
+"pick_prob": 62.4,
+"margin": 3.1,
 "conf": 4,
 "created": "2026-12-11T23:45+00:00"
 },
@@ -4155,8 +4173,8 @@
 "hid": "MUN",
 "aid": "OLY",
 "pick": "2",
-"pick_prob": 72.4,
-"margin": 6.0,
+"pick_prob": 73.8,
+"margin": 6.4,
 "conf": 6,
 "created": "2026-12-11T23:45+00:00"
 },
@@ -4174,9 +4192,9 @@
 "hid": "ASV",
 "aid": "BAR",
 "pick": "2",
-"pick_prob": 62.0,
-"margin": 3.0,
-"conf": 4,
+"pick_prob": 59.9,
+"margin": 2.5,
+"conf": 3,
 "created": "2026-12-11T23:45+00:00"
 },
 {
@@ -4193,8 +4211,8 @@
 "hid": "VIR",
 "aid": "MAD",
 "pick": "2",
-"pick_prob": 60.6,
-"margin": 2.7,
+"pick_prob": 58.5,
+"margin": 2.1,
 "conf": 3,
 "created": "2026-12-11T23:45+00:00"
 },
@@ -4212,8 +4230,8 @@
 "hid": "DUB",
 "aid": "PAN",
 "pick": "1",
-"pick_prob": 58.4,
-"margin": 2.1,
+"pick_prob": 57.0,
+"margin": 1.8,
 "conf": 3,
 "created": "2026-12-13T05:59+00:00"
 },
@@ -4250,8 +4268,8 @@
 "hid": "RED",
 "aid": "BAS",
 "pick": "1",
-"pick_prob": 76.8,
-"margin": 7.4,
+"pick_prob": 76.4,
+"margin": 7.3,
 "conf": 7,
 "created": "2026-12-13T05:59+00:00"
 },
@@ -4269,8 +4287,8 @@
 "hid": "TEL",
 "aid": "IST",
 "pick": "2",
-"pick_prob": 51.5,
-"margin": 0.4,
+"pick_prob": 50.2,
+"margin": 0.0,
 "conf": 1,
 "created": "2026-12-13T05:59+00:00"
 },
@@ -4288,9 +4306,9 @@
 "hid": "MIL",
 "aid": "PRS",
 "pick": "1",
-"pick_prob": 55.5,
-"margin": 1.4,
-"conf": 2,
+"pick_prob": 59.0,
+"margin": 2.3,
+"conf": 3,
 "created": "2026-12-13T05:59+00:00"
 },
 {
@@ -4463,5 +4481,100 @@
 "margin": 0.9,
 "conf": 2,
 "created": "2026-12-17T13:30+00:00"
+},
+{
+"key": "EL|2026-12-29|Fenerbahce Tarfin Istanbul|Panathinaikos AKTOR Athens",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-29",
+"time": "18:45",
+"round": "J20",
+"home": "Fenerbahce Tarfin Istanbul",
+"away": "Panathinaikos AKTOR Athens",
+"hid": "ULK",
+"aid": "PAN",
+"pick": "1",
+"pick_prob": 61.9,
+"margin": 3.0,
+"conf": 4,
+"created": "2026-12-19T12:33+00:00"
+},
+{
+"key": "EL|2026-12-29|Hapoel IBI Tel Aviv|Maccabi Rapyd Tel Aviv",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-29",
+"time": "20:00",
+"round": "J20",
+"home": "Hapoel IBI Tel Aviv",
+"away": "Maccabi Rapyd Tel Aviv",
+"hid": "HTA",
+"aid": "TEL",
+"pick": "1",
+"pick_prob": 76.2,
+"margin": 7.2,
+"conf": 7,
+"created": "2026-12-19T12:33+00:00"
+},
+{
+"key": "EL|2026-12-29|Kosner Baskonia Vitoria-Gasteiz|Valencia Basket",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-29",
+"time": "20:30",
+"round": "J20",
+"home": "Kosner Baskonia Vitoria-Gasteiz",
+"away": "Valencia Basket",
+"hid": "BAS",
+"aid": "PAM",
+"pick": "2",
+"pick_prob": 59.0,
+"margin": 2.3,
+"conf": 3,
+"created": "2026-12-19T12:33+00:00"
+},
+{
+"key": "EL|2026-12-29|Partizan Mozzart Bet Belgrade|Zalgiris Kaunas",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-29",
+"time": "20:45",
+"round": "J20",
+"home": "Partizan Mozzart Bet Belgrade",
+"away": "Zalgiris Kaunas",
+"hid": "PAR",
+"aid": "ZAL",
+"pick": "1",
+"pick_prob": 61.2,
+"margin": 2.8,
+"conf": 4,
+"created": "2026-12-19T12:33+00:00"
+},
+{
+"key": "EL|2026-12-29|Real Madrid|Dubai Basketball",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2026-12-29",
+"time": "21:00",
+"round": "J20",
+"home": "Real Madrid",
+"away": "Dubai Basketball",
+"hid": "MAD",
+"aid": "DUB",
+"pick": "1",
+"pick_prob": 68.6,
+"margin": 4.9,
+"conf": 5,
+"created": "2026-12-19T12:33+00:00"
 }
 ]
