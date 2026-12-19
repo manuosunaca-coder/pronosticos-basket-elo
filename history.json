@@ -3967,7 +3967,10 @@
 "pick_prob": 75.1,
 "margin": 6.9,
 "conf": 7,
-"created": "2026-12-09T01:20+00:00"
+"created": "2026-12-09T01:20+00:00",
+"score": "104-80",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-19|Unicaja|Asisa Joventut",
@@ -4401,9 +4404,9 @@
 "hid": "burgos",
 "aid": "zaragoza",
 "pick": "1",
-"pick_prob": 57.0,
-"margin": 1.7,
-"conf": 3,
+"pick_prob": 55.8,
+"margin": 1.5,
+"conf": 2,
 "created": "2026-12-17T13:30+00:00"
 },
 {
@@ -4458,8 +4461,8 @@
 "hid": "obradoiro",
 "aid": "murcia",
 "pick": "2",
-"pick_prob": 52.8,
-"margin": 0.7,
+"pick_prob": 53.9,
+"margin": 1.0,
 "conf": 2,
 "created": "2026-12-17T13:30+00:00"
 },
