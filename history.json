@@ -4143,7 +4143,10 @@
 "pick_prob": 72.3,
 "margin": 6.0,
 "conf": 6,
-"created": "2026-12-10T05:44+00:00"
+"created": "2026-12-10T05:44+00:00",
+"score": "84-90",
+"result": "2",
+"win": true
 },
 {
 "key": "EL|2026-12-22|Besiktas Fuzul Istanbul|Fenerbahce Tarfin Istanbul",
@@ -4425,8 +4428,8 @@
 "hid": "burgos",
 "aid": "zaragoza",
 "pick": "1",
-"pick_prob": 55.8,
-"margin": 1.5,
+"pick_prob": 56.4,
+"margin": 1.6,
 "conf": 2,
 "created": "2026-12-17T13:30+00:00"
 },
@@ -4501,8 +4504,8 @@
 "hid": "barca",
 "aid": "realmadrid",
 "pick": "2",
-"pick_prob": 54.1,
-"margin": 1.0,
+"pick_prob": 54.6,
+"margin": 1.2,
 "conf": 2,
 "created": "2026-12-17T13:30+00:00"
 },
