@@ -4165,7 +4165,10 @@
 "pick_prob": 60.9,
 "margin": 2.8,
 "conf": 3,
-"created": "2026-12-11T23:45+00:00"
+"created": "2026-12-11T23:45+00:00",
+"score": "71-90",
+"result": "2",
+"win": true
 },
 {
 "key": "EL|2026-12-22|Hapoel IBI Tel Aviv|Partizan Mozzart Bet Belgrade",
@@ -4203,7 +4206,10 @@
 "pick_prob": 73.8,
 "margin": 6.4,
 "conf": 6,
-"created": "2026-12-11T23:45+00:00"
+"created": "2026-12-11T23:45+00:00",
+"score": "71-94",
+"result": "2",
+"win": true
 },
 {
 "key": "EL|2026-12-22|LDLC ASVEL Villeurbanne|FC Barcelona",
@@ -4523,8 +4529,8 @@
 "hid": "ULK",
 "aid": "PAN",
 "pick": "1",
-"pick_prob": 61.9,
-"margin": 3.0,
+"pick_prob": 63.5,
+"margin": 3.4,
 "conf": 4,
 "created": "2026-12-19T12:33+00:00"
 },
@@ -4694,8 +4700,8 @@
 "hid": "ASV",
 "aid": "OLY",
 "pick": "2",
-"pick_prob": 81.4,
-"margin": 9.2,
+"pick_prob": 82.1,
+"margin": 9.5,
 "conf": 8,
 "created": "2026-12-20T12:39+00:00"
 },
@@ -4713,8 +4719,8 @@
 "hid": "MUN",
 "aid": "BES",
 "pick": "1",
-"pick_prob": 59.8,
-"margin": 2.5,
+"pick_prob": 60.3,
+"margin": 2.6,
 "conf": 3,
 "created": "2026-12-20T12:39+00:00"
 },
