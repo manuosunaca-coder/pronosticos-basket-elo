@@ -4275,7 +4275,10 @@
 "pick_prob": 57.0,
 "margin": 1.8,
 "conf": 3,
-"created": "2026-12-13T05:59+00:00"
+"created": "2026-12-13T05:59+00:00",
+"score": "73-70",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-23|Zalgiris Kaunas|Valencia Basket",
@@ -4294,7 +4297,10 @@
 "pick_prob": 51.1,
 "margin": 0.3,
 "conf": 1,
-"created": "2026-12-13T05:59+00:00"
+"created": "2026-12-13T05:59+00:00",
+"score": "89-96",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-23|Crvena Zvezda Meridianbet Belgrade|Kosner Baskonia Vitoria-Gasteiz",
@@ -4538,8 +4544,8 @@
 "hid": "ULK",
 "aid": "PAN",
 "pick": "1",
-"pick_prob": 63.5,
-"margin": 3.4,
+"pick_prob": 64.1,
+"margin": 3.6,
 "conf": 4,
 "created": "2026-12-19T12:33+00:00"
 },
@@ -4576,8 +4582,8 @@
 "hid": "BAS",
 "aid": "PAM",
 "pick": "2",
-"pick_prob": 59.0,
-"margin": 2.3,
+"pick_prob": 60.2,
+"margin": 2.6,
 "conf": 3,
 "created": "2026-12-19T12:33+00:00"
 },
@@ -4595,9 +4601,9 @@
 "hid": "PAR",
 "aid": "ZAL",
 "pick": "1",
-"pick_prob": 60.1,
-"margin": 2.5,
-"conf": 3,
+"pick_prob": 61.3,
+"margin": 2.8,
+"conf": 4,
 "created": "2026-12-19T12:33+00:00"
 },
 {
@@ -4614,8 +4620,8 @@
 "hid": "MAD",
 "aid": "DUB",
 "pick": "1",
-"pick_prob": 67.2,
-"margin": 4.5,
+"pick_prob": 66.6,
+"margin": 4.3,
 "conf": 5,
 "created": "2026-12-19T12:33+00:00"
 },
