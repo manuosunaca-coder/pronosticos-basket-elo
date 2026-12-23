@@ -4187,7 +4187,10 @@
 "pick_prob": 62.4,
 "margin": 3.1,
 "conf": 4,
-"created": "2026-12-11T23:45+00:00"
+"created": "2026-12-11T23:45+00:00",
+"score": "101-90",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-22|FC Bayern Munich|Olympiacos Piraeus",
@@ -4228,7 +4231,10 @@
 "pick_prob": 59.9,
 "margin": 2.5,
 "conf": 3,
-"created": "2026-12-11T23:45+00:00"
+"created": "2026-12-11T23:45+00:00",
+"score": "85-93",
+"result": "2",
+"win": true
 },
 {
 "key": "EL|2026-12-22|Virtus Bologna|Real Madrid",
@@ -4247,7 +4253,10 @@
 "pick_prob": 58.5,
 "margin": 2.1,
 "conf": 3,
-"created": "2026-12-11T23:45+00:00"
+"created": "2026-12-11T23:45+00:00",
+"score": "113-105",
+"result": "1",
+"win": false
 },
 {
 "key": "EL|2026-12-23|Dubai Basketball|Panathinaikos AKTOR Athens",
@@ -4548,8 +4557,8 @@
 "hid": "HTA",
 "aid": "TEL",
 "pick": "1",
-"pick_prob": 76.2,
-"margin": 7.2,
+"pick_prob": 77.0,
+"margin": 7.5,
 "conf": 7,
 "created": "2026-12-19T12:33+00:00"
 },
@@ -4586,9 +4595,9 @@
 "hid": "PAR",
 "aid": "ZAL",
 "pick": "1",
-"pick_prob": 61.2,
-"margin": 2.8,
-"conf": 4,
+"pick_prob": 60.1,
+"margin": 2.5,
+"conf": 3,
 "created": "2026-12-19T12:33+00:00"
 },
 {
@@ -4605,8 +4614,8 @@
 "hid": "MAD",
 "aid": "DUB",
 "pick": "1",
-"pick_prob": 68.6,
-"margin": 4.9,
+"pick_prob": 67.2,
+"margin": 4.5,
 "conf": 5,
 "created": "2026-12-19T12:33+00:00"
 },
@@ -4662,8 +4671,8 @@
 "hid": "IST",
 "aid": "BAR",
 "pick": "1",
-"pick_prob": 59.6,
-"margin": 2.4,
+"pick_prob": 58.7,
+"margin": 2.2,
 "conf": 3,
 "created": "2026-12-20T12:39+00:00"
 },
@@ -4700,8 +4709,8 @@
 "hid": "ASV",
 "aid": "OLY",
 "pick": "2",
-"pick_prob": 82.1,
-"margin": 9.5,
+"pick_prob": 82.7,
+"margin": 9.7,
 "conf": 8,
 "created": "2026-12-20T12:39+00:00"
 },
@@ -4738,8 +4747,8 @@
 "hid": "VIR",
 "aid": "MIL",
 "pick": "1",
-"pick_prob": 59.1,
-"margin": 2.3,
+"pick_prob": 60.6,
+"margin": 2.7,
 "conf": 3,
 "created": "2026-12-20T12:39+00:00"
 },
@@ -4799,5 +4808,62 @@
 "margin": 4.7,
 "conf": 5,
 "created": "2026-12-20T12:39+00:00"
+},
+{
+"key": "ACB|2027-01-02|Monbus Obradoiro|Valencia Basket",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-02",
+"time": "18:00",
+"round": "J16",
+"home": "Monbus Obradoiro",
+"away": "Valencia Basket",
+"hid": "obradoiro",
+"aid": "valencia",
+"pick": "2",
+"pick_prob": 69.8,
+"margin": 5.2,
+"conf": 5,
+"created": "2026-12-23T14:04+00:00"
+},
+{
+"key": "ACB|2027-01-02|Unicaja|Surne Bilbao",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-02",
+"time": "19:30",
+"round": "J16",
+"home": "Unicaja",
+"away": "Surne Bilbao",
+"hid": "unicaja",
+"aid": "bilbao",
+"pick": "1",
+"pick_prob": 59.8,
+"margin": 2.5,
+"conf": 3,
+"created": "2026-12-23T14:04+00:00"
+},
+{
+"key": "ACB|2027-01-02|Real Madrid|La Laguna Tenerife",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-02",
+"time": "21:00",
+"round": "J16",
+"home": "Real Madrid",
+"away": "La Laguna Tenerife",
+"hid": "realmadrid",
+"aid": "tenerife",
+"pick": "1",
+"pick_prob": 78.7,
+"margin": 8.1,
+"conf": 7,
+"created": "2026-12-23T14:04+00:00"
 }
 ]
