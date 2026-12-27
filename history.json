@@ -4385,7 +4385,10 @@
 "pick_prob": 70.2,
 "margin": 5.3,
 "conf": 6,
-"created": "2026-12-17T13:30+00:00"
+"created": "2026-12-17T13:30+00:00",
+"score": "83-69",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-27|Kosner Baskonia|Río Breogán",
@@ -4404,7 +4407,10 @@
 "pick_prob": 74.4,
 "margin": 6.6,
 "conf": 6,
-"created": "2026-12-17T13:30+00:00"
+"created": "2026-12-17T13:30+00:00",
+"score": "102-84",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-27|La Laguna Tenerife|Surne Bilbao",
@@ -4667,8 +4673,8 @@
 "hid": "breogan",
 "aid": "coruna",
 "pick": "1",
-"pick_prob": 76.4,
-"margin": 7.3,
+"pick_prob": 75.6,
+"margin": 7.0,
 "conf": 7,
 "created": "2026-12-20T12:39+00:00"
 },
@@ -4800,8 +4806,8 @@
 "hid": "murcia",
 "aid": "joventut",
 "pick": "1",
-"pick_prob": 66.8,
-"margin": 4.3,
+"pick_prob": 65.9,
+"margin": 4.1,
 "conf": 5,
 "created": "2026-12-20T12:39+00:00"
 },
@@ -4914,8 +4920,8 @@
 "hid": "breogan",
 "aid": "murcia",
 "pick": "2",
-"pick_prob": 51.1,
-"margin": 0.3,
+"pick_prob": 52.0,
+"margin": 0.5,
 "conf": 1,
 "created": "2026-12-24T14:06+00:00"
 },
@@ -4952,8 +4958,8 @@
 "hid": "joventut",
 "aid": "coruna",
 "pick": "1",
-"pick_prob": 79.9,
-"margin": 8.6,
+"pick_prob": 80.5,
+"margin": 8.8,
 "conf": 8,
 "created": "2026-12-24T14:06+00:00"
 },
@@ -4971,8 +4977,8 @@
 "hid": "zaragoza",
 "aid": "manresa",
 "pick": "1",
-"pick_prob": 63.0,
-"margin": 3.3,
+"pick_prob": 63.9,
+"margin": 3.6,
 "conf": 4,
 "created": "2026-12-24T14:06+00:00"
 },
@@ -4990,8 +4996,8 @@
 "hid": "barca",
 "aid": "baskonia",
 "pick": "1",
-"pick_prob": 62.2,
-"margin": 3.1,
+"pick_prob": 61.3,
+"margin": 2.9,
 "conf": 4,
 "created": "2026-12-24T14:06+00:00"
 },
@@ -5013,5 +5019,43 @@
 "margin": 1.8,
 "conf": 3,
 "created": "2026-12-25T14:04+00:00"
+},
+{
+"key": "ACB|2027-01-06|Casademont Zaragoza|Kosner Baskonia",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-06",
+"time": "19:00",
+"round": "J15",
+"home": "Casademont Zaragoza",
+"away": "Kosner Baskonia",
+"hid": "zaragoza",
+"aid": "baskonia",
+"pick": "2",
+"pick_prob": 58.9,
+"margin": 2.2,
+"conf": 3,
+"created": "2026-12-27T13:40+00:00"
+},
+{
+"key": "EL|2027-01-06|FC Barcelona|Besiktas Fuzul Istanbul",
+"lg": "EL",
+"league": "Euroliga",
+"flag": "eu",
+"season": 2026,
+"date": "2027-01-06",
+"time": "20:30",
+"round": "J21",
+"home": "FC Barcelona",
+"away": "Besiktas Fuzul Istanbul",
+"hid": "BAR",
+"aid": "BES",
+"pick": "1",
+"pick_prob": 72.2,
+"margin": 5.9,
+"conf": 6,
+"created": "2026-12-27T13:40+00:00"
 }
 ]
