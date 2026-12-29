@@ -4583,7 +4583,10 @@
 "pick_prob": 64.1,
 "margin": 3.6,
 "conf": 4,
-"created": "2026-12-19T12:33+00:00"
+"created": "2026-12-19T12:33+00:00",
+"score": "76-72",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-29|Hapoel IBI Tel Aviv|Maccabi Rapyd Tel Aviv",
@@ -4602,7 +4605,10 @@
 "pick_prob": 76.0,
 "margin": 7.2,
 "conf": 7,
-"created": "2026-12-19T12:33+00:00"
+"created": "2026-12-19T12:33+00:00",
+"score": "91-89",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-29|Kosner Baskonia Vitoria-Gasteiz|Valencia Basket",
@@ -4621,7 +4627,10 @@
 "pick_prob": 60.8,
 "margin": 2.7,
 "conf": 3,
-"created": "2026-12-19T12:33+00:00"
+"created": "2026-12-19T12:33+00:00",
+"score": "93-105",
+"result": "2",
+"win": true
 },
 {
 "key": "EL|2026-12-29|Partizan Mozzart Bet Belgrade|Zalgiris Kaunas",
@@ -5093,7 +5102,7 @@
 "hid": "TEL",
 "aid": "PAN",
 "pick": "2",
-"pick_prob": 64.6,
+"pick_prob": 64.3,
 "margin": 3.7,
 "conf": 4,
 "created": "2026-12-28T16:58+00:00"
@@ -5112,8 +5121,8 @@
 "hid": "IST",
 "aid": "ULK",
 "pick": "2",
-"pick_prob": 57.7,
-"margin": 1.9,
+"pick_prob": 58.3,
+"margin": 2.1,
 "conf": 3,
 "created": "2026-12-28T16:58+00:00"
 },
@@ -5150,9 +5159,9 @@
 "hid": "PAM",
 "aid": "PAR",
 "pick": "1",
-"pick_prob": 74.3,
-"margin": 6.6,
-"conf": 6,
+"pick_prob": 75.3,
+"margin": 6.9,
+"conf": 7,
 "created": "2026-12-28T16:58+00:00"
 },
 {
@@ -5169,8 +5178,8 @@
 "hid": "MIL",
 "aid": "HTA",
 "pick": "1",
-"pick_prob": 59.0,
-"margin": 2.3,
+"pick_prob": 58.7,
+"margin": 2.2,
 "conf": 3,
 "created": "2026-12-28T16:58+00:00"
 },
@@ -5264,8 +5273,8 @@
 "hid": "BAS",
 "aid": "VIR",
 "pick": "1",
-"pick_prob": 56.4,
-"margin": 1.6,
+"pick_prob": 55.2,
+"margin": 1.3,
 "conf": 2,
 "created": "2026-12-29T00:13+00:00"
 },
