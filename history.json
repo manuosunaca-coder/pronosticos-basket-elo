@@ -4693,7 +4693,10 @@
 "pick_prob": 79.7,
 "margin": 8.5,
 "conf": 8,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "89-79",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-30|Río Breogán|Leyma Coruña",
@@ -4712,7 +4715,10 @@
 "pick_prob": 76.4,
 "margin": 7.3,
 "conf": 7,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "97-104",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-30|Anadolu Efes Istanbul|FC Barcelona",
@@ -4731,7 +4737,10 @@
 "pick_prob": 57.3,
 "margin": 1.8,
 "conf": 3,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "101-75",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-30|FIATC Girona|MoraBanc Andorra",
@@ -4750,7 +4759,10 @@
 "pick_prob": 74.3,
 "margin": 6.6,
 "conf": 6,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "93-82",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-30|LDLC ASVEL Villeurbanne|Olympiacos Piraeus",
@@ -4769,7 +4781,10 @@
 "pick_prob": 82.7,
 "margin": 9.7,
 "conf": 8,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "83-109",
+"result": "2",
+"win": true
 },
 {
 "key": "EL|2026-12-30|FC Bayern Munich|Besiktas Fuzul Istanbul",
@@ -4788,7 +4803,10 @@
 "pick_prob": 60.3,
 "margin": 2.6,
 "conf": 3,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "72-74",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-30|Virtus Bologna|Armani Olimpia Milan",
@@ -4807,7 +4825,10 @@
 "pick_prob": 59.6,
 "margin": 2.4,
 "conf": 3,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "84-100",
+"result": "2",
+"win": false
 },
 {
 "key": "EL|2026-12-30|Paris Basketball|Crvena Zvezda Meridianbet Belgrade",
@@ -4826,7 +4847,10 @@
 "pick_prob": 53.2,
 "margin": 0.8,
 "conf": 2,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "73-80",
+"result": "2",
+"win": false
 },
 {
 "key": "ACB|2026-12-30|UCAM Murcia|Asisa Joventut",
@@ -4845,7 +4869,10 @@
 "pick_prob": 65.0,
 "margin": 3.8,
 "conf": 4,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "83-78",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2026-12-30|Unicaja|Monbus Obradoiro",
@@ -4864,7 +4891,10 @@
 "pick_prob": 68.2,
 "margin": 4.7,
 "conf": 5,
-"created": "2026-12-20T12:39+00:00"
+"created": "2026-12-20T12:39+00:00",
+"score": "90-83",
+"result": "1",
+"win": true
 },
 {
 "key": "ACB|2027-01-02|Monbus Obradoiro|Valencia Basket",
@@ -4880,9 +4910,9 @@
 "hid": "obradoiro",
 "aid": "valencia",
 "pick": "2",
-"pick_prob": 69.4,
-"margin": 5.1,
-"conf": 5,
+"pick_prob": 70.0,
+"margin": 5.3,
+"conf": 6,
 "created": "2026-12-23T14:04+00:00"
 },
 {
@@ -4899,7 +4929,7 @@
 "hid": "unicaja",
 "aid": "bilbao",
 "pick": "1",
-"pick_prob": 62.2,
+"pick_prob": 62.3,
 "margin": 3.1,
 "conf": 4,
 "created": "2026-12-23T14:04+00:00"
@@ -4937,8 +4967,8 @@
 "hid": "lleida",
 "aid": "girona",
 "pick": "2",
-"pick_prob": 57.1,
-"margin": 1.8,
+"pick_prob": 58.3,
+"margin": 2.1,
 "conf": 3,
 "created": "2026-12-24T14:06+00:00"
 },
@@ -4956,9 +4986,9 @@
 "hid": "breogan",
 "aid": "murcia",
 "pick": "2",
-"pick_prob": 51.1,
-"margin": 0.3,
-"conf": 1,
+"pick_prob": 53.9,
+"margin": 1.0,
+"conf": 2,
 "created": "2026-12-24T14:06+00:00"
 },
 {
@@ -4975,8 +5005,8 @@
 "hid": "andorra",
 "aid": "burgos",
 "pick": "1",
-"pick_prob": 54.8,
-"margin": 1.2,
+"pick_prob": 54.1,
+"margin": 1.0,
 "conf": 2,
 "created": "2026-12-24T14:06+00:00"
 },
@@ -4994,8 +5024,8 @@
 "hid": "joventut",
 "aid": "coruna",
 "pick": "1",
-"pick_prob": 81.2,
-"margin": 9.1,
+"pick_prob": 79.4,
+"margin": 8.4,
 "conf": 8,
 "created": "2026-12-24T14:06+00:00"
 },
@@ -5089,9 +5119,9 @@
 "hid": "BAR",
 "aid": "BES",
 "pick": "1",
-"pick_prob": 72.2,
-"margin": 5.9,
-"conf": 6,
+"pick_prob": 69.5,
+"margin": 5.1,
+"conf": 5,
 "created": "2026-12-27T13:40+00:00"
 },
 {
@@ -5127,9 +5157,9 @@
 "hid": "IST",
 "aid": "ULK",
 "pick": "2",
-"pick_prob": 58.3,
-"margin": 2.1,
-"conf": 3,
+"pick_prob": 56.0,
+"margin": 1.5,
+"conf": 2,
 "created": "2026-12-28T16:58+00:00"
 },
 {
@@ -5146,8 +5176,8 @@
 "hid": "ZAL",
 "aid": "PRS",
 "pick": "1",
-"pick_prob": 61.1,
-"margin": 2.8,
+"pick_prob": 62.4,
+"margin": 3.1,
 "conf": 4,
 "created": "2026-12-28T16:58+00:00"
 },
@@ -5184,9 +5214,9 @@
 "hid": "MIL",
 "aid": "HTA",
 "pick": "1",
-"pick_prob": 58.7,
-"margin": 2.2,
-"conf": 3,
+"pick_prob": 61.2,
+"margin": 2.8,
+"conf": 4,
 "created": "2026-12-28T16:58+00:00"
 },
 {
@@ -5203,8 +5233,8 @@
 "hid": "MAD",
 "aid": "OLY",
 "pick": "2",
-"pick_prob": 53.6,
-"margin": 0.9,
+"pick_prob": 54.4,
+"margin": 1.1,
 "conf": 2,
 "created": "2026-12-28T16:58+00:00"
 },
@@ -5222,8 +5252,8 @@
 "hid": "DUB",
 "aid": "MUN",
 "pick": "1",
-"pick_prob": 81.6,
-"margin": 9.3,
+"pick_prob": 82.2,
+"margin": 9.5,
 "conf": 8,
 "created": "2026-12-29T00:13+00:00"
 },
@@ -5241,8 +5271,8 @@
 "hid": "RED",
 "aid": "ASV",
 "pick": "1",
-"pick_prob": 86.0,
-"margin": 11.3,
+"pick_prob": 87.0,
+"margin": 11.8,
 "conf": 9,
 "created": "2026-12-29T00:13+00:00"
 },
@@ -5279,9 +5309,9 @@
 "hid": "BAS",
 "aid": "VIR",
 "pick": "1",
-"pick_prob": 55.2,
-"margin": 1.3,
-"conf": 2,
+"pick_prob": 57.7,
+"margin": 1.9,
+"conf": 3,
 "created": "2026-12-29T00:13+00:00"
 },
 {
@@ -5302,5 +5332,176 @@
 "margin": 2.8,
 "conf": 3,
 "created": "2026-12-29T00:13+00:00"
+},
+{
+"key": "ACB|2027-01-10|Asisa Joventut|iLERNA Lleida",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-10",
+"time": "12:00",
+"round": "J17",
+"home": "Asisa Joventut",
+"away": "iLERNA Lleida",
+"hid": "joventut",
+"aid": "lleida",
+"pick": "1",
+"pick_prob": 80.0,
+"margin": 8.6,
+"conf": 8,
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"key": "ACB|2027-01-10|Recoletas Salud San Pablo Burgos|Leyma Coruña",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-10",
+"time": "16:30",
+"round": "J17",
+"home": "Recoletas Salud San Pablo Burgos",
+"away": "Leyma Coruña",
+"hid": "burgos",
+"aid": "coruna",
+"pick": "1",
+"pick_prob": 67.7,
+"margin": 4.6,
+"conf": 5,
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"key": "ACB|2027-01-10|Real Madrid|FIATC Girona",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-10",
+"time": "19:00",
+"round": "J17",
+"home": "Real Madrid",
+"away": "FIATC Girona",
+"hid": "realmadrid",
+"aid": "girona",
+"pick": "1",
+"pick_prob": 85.7,
+"margin": 11.1,
+"conf": 9,
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"key": "ACB|2027-01-10|Valencia Basket|Surne Bilbao",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-10",
+"time": "19:00",
+"round": "J17",
+"home": "Valencia Basket",
+"away": "Surne Bilbao",
+"hid": "valencia",
+"aid": "bilbao",
+"pick": "1",
+"pick_prob": 80.2,
+"margin": 8.7,
+"conf": 8,
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"key": "ACB|2027-01-10|UCAM Murcia|Kids&Us Manresa",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-10",
+"time": "19:00",
+"round": "J17",
+"home": "UCAM Murcia",
+"away": "Kids&Us Manresa",
+"hid": "murcia",
+"aid": "manresa",
+"pick": "1",
+"pick_prob": 75.9,
+"margin": 7.1,
+"conf": 7,
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"key": "ACB|2027-01-10|La Laguna Tenerife|Río Breogán",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-10",
+"time": "19:00",
+"round": "J17",
+"home": "La Laguna Tenerife",
+"away": "Río Breogán",
+"hid": "tenerife",
+"aid": "breogan",
+"pick": "1",
+"pick_prob": 74.3,
+"margin": 6.6,
+"conf": 6,
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"key": "ACB|2027-01-10|MoraBanc Andorra|Barça",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-10",
+"time": "19:00",
+"round": "J17",
+"home": "MoraBanc Andorra",
+"away": "Barça",
+"hid": "andorra",
+"aid": "barca",
+"pick": "2",
+"pick_prob": 70.0,
+"margin": 5.2,
+"conf": 5,
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"key": "ACB|2027-01-10|Kosner Baskonia|Unicaja",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-10",
+"time": "19:00",
+"round": "J17",
+"home": "Kosner Baskonia",
+"away": "Unicaja",
+"hid": "baskonia",
+"aid": "unicaja",
+"pick": "1",
+"pick_prob": 68.8,
+"margin": 4.9,
+"conf": 5,
+"created": "2026-12-30T23:21+00:00"
+},
+{
+"key": "ACB|2027-01-10|Monbus Obradoiro|Casademont Zaragoza",
+"lg": "ACB",
+"league": "Liga Endesa",
+"flag": "es",
+"season": 2026,
+"date": "2027-01-10",
+"time": "19:00",
+"round": "J17",
+"home": "Monbus Obradoiro",
+"away": "Casademont Zaragoza",
+"hid": "obradoiro",
+"aid": "zaragoza",
+"pick": "1",
+"pick_prob": 59.4,
+"margin": 2.4,
+"conf": 3,
+"created": "2026-12-30T23:21+00:00"
 }
 ]
