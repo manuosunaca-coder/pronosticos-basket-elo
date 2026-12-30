@@ -4649,7 +4649,10 @@
 "pick_prob": 61.3,
 "margin": 2.8,
 "conf": 4,
-"created": "2026-12-19T12:33+00:00"
+"created": "2026-12-19T12:33+00:00",
+"score": "88-76",
+"result": "1",
+"win": true
 },
 {
 "key": "EL|2026-12-29|Real Madrid|Dubai Basketball",
@@ -4668,7 +4671,10 @@
 "pick_prob": 66.6,
 "margin": 4.3,
 "conf": 5,
-"created": "2026-12-19T12:33+00:00"
+"created": "2026-12-19T12:33+00:00",
+"score": "88-102",
+"result": "2",
+"win": false
 },
 {
 "key": "ACB|2026-12-30|Surne Bilbao|iLERNA Lleida",
@@ -5140,8 +5146,8 @@
 "hid": "ZAL",
 "aid": "PRS",
 "pick": "1",
-"pick_prob": 62.3,
-"margin": 3.1,
+"pick_prob": 61.1,
+"margin": 2.8,
 "conf": 4,
 "created": "2026-12-28T16:58+00:00"
 },
@@ -5159,9 +5165,9 @@
 "hid": "PAM",
 "aid": "PAR",
 "pick": "1",
-"pick_prob": 75.3,
-"margin": 6.9,
-"conf": 7,
+"pick_prob": 74.4,
+"margin": 6.6,
+"conf": 6,
 "created": "2026-12-28T16:58+00:00"
 },
 {
@@ -5197,9 +5203,9 @@
 "hid": "MAD",
 "aid": "OLY",
 "pick": "2",
-"pick_prob": 50.9,
-"margin": 0.2,
-"conf": 1,
+"pick_prob": 53.6,
+"margin": 0.9,
+"conf": 2,
 "created": "2026-12-28T16:58+00:00"
 },
 {
@@ -5216,8 +5222,8 @@
 "hid": "DUB",
 "aid": "MUN",
 "pick": "1",
-"pick_prob": 80.0,
-"margin": 8.6,
+"pick_prob": 81.6,
+"margin": 9.3,
 "conf": 8,
 "created": "2026-12-29T00:13+00:00"
 },
